@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>VTU Results Portal - Register</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #4b6cb7, #182848);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .card {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    width: 400px;
+    text-align: center;
+    overflow-y: auto;
+    max-height: 90vh;
+  }
+
+  h1 {
+    color: #182848;
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+  }
+
+  h3 {
+    color: #4b6cb7;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+
+  .form-group {
+    margin: 12px 0;
+    text-align: left;
+  }
+
+  label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #182848;
+  }
+
+  input[type="text"], input[type="number"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+  }
+
+  input:focus {
+    border-color: #4b6cb7;
+    outline: none;
+    box-shadow: 0 0 6px rgba(75,108,183,0.4);
+  }
+
+  input[type="submit"] {
+    background: #4b6cb7;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 15px;
+  }
+
+  input[type="submit"]:hover {
+    background: #182848;
+  }
+
+  p {
+    margin-top: 15px;
+    font-size: 0.9rem;
+  }
+
+  a {
+    color: #4b6cb7;
+    font-weight: 600;
+    text-decoration: none;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Register</h1>
+    <h3>Enter Details</h3>
+    <form action="http://localhost:9090/UniversityResultsProject/RegistrationController">
+      <div class="form-group">
+        <label for="uid">ID</label>
+        <input type="number" name="uid" id="uid" required>
+      </div>
+      <div class="form-group">
+        <label for="un">Name</label>
+        <input type="text" name="un" id="un" required>
+      </div>
+      <div class="form-group">
+        <label for="ue">Email</label>
+        <input type="email" name="ue" id="ue" required>
+      </div>
+      <div class="form-group">
+        <label for="uph">Phone Number</label>
+        <input type="text" name="uph" id="uph" required>
+      </div>
+      <div class="form-group">
+        <label for="up">Password</label>
+        <input type="password" name="up" id="up" required>
+      </div>
+      <div class="form-group">
+        <label for="m1">Marks 1</label>
+        <input type="number" name="m1" id="m1" required>
+      </div>
+      <div class="form-group">
+        <label for="m2">Marks 2</label>
+        <input type="number" name="m2" id="m2" required>
+      </div>
+      <div class="form-group">
+        <label for="m3">Marks 3</label>
+        <input type="number" name="m3" id="m3" required>
+      </div>
+      <input type="submit" value="Register">
+    </form>
+    <p>Already Registered? <a href="login.html">Login</a></p>
+  </div>
+</body>
+</html>

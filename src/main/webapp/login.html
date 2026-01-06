@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>VTU Results Portal - Login</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #4b6cb7, #182848);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .card {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+    animation: fadeIn 0.7s ease-in-out;
+  }
+
+  h1 {
+    color: #182848;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+  }
+
+  .form-group {
+    margin: 15px 0;
+    text-align: left;
+  }
+
+  label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #182848;
+  }
+
+  input[type="text"], input[type="number"], input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+  }
+
+  input:focus {
+    border-color: #4b6cb7;
+    outline: none;
+    box-shadow: 0 0 6px rgba(75,108,183,0.4);
+  }
+
+  input[type="submit"] {
+    background: #4b6cb7;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 15px;
+  }
+
+  input[type="submit"]:hover {
+    background: #182848;
+  }
+
+  p {
+    margin-top: 15px;
+    font-size: 0.9rem;
+  }
+
+  a {
+    color: #4b6cb7;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Login</h1>
+    <form action="http://localhost:9090/UniversityResultsProject/LoginController">
+      <div class="form-group">
+        <label for="uid">ID</label>
+        <input type="number" name="uid" id="uid" required>
+      </div>
+      <div class="form-group">
+        <label for="up">Password</label>
+        <input type="password" name="up" id="up" required>
+      </div>
+      <input type="submit" value="Login">
+    </form>
+    <p>New User? <a href="register.html">Register</a></p>
+  </div>
+</body>
+</html>

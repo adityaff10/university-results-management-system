@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>VTU Results Portal - View Result</title>
+<style>
+  body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #4b6cb7, #182848);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .card {
+    background: #fff;
+    color: #182848;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+    animation: fadeIn 0.7s ease-in-out;
+  }
+
+  h1 {
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+  }
+
+  h3 {
+    margin-bottom: 25px;
+    color: #4b6cb7;
+    font-weight: 500;
+  }
+
+  .form-group {
+    margin: 12px 0;
+    text-align: left;
+  }
+
+  label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  input[type="number"] {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+  }
+
+  input[type="submit"] {
+    background: #4b6cb7;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+  }
+
+  input[type="submit"]:hover {
+    background: #182848;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>View Result</h1>
+    <h3>Enter Your Student ID</h3>
+    <form action="http://localhost:9090/UniversityResultsProject/ResultController">
+      <div class="form-group">
+        <label for="uid">Student ID:</label>
+        <input type="number" name="uid" id="uid" required>
+      </div>
+      <input type="submit" value="View Result">
+    </form>
+  </div>
+</body>
+</html>
